@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap');
+
+:root {
+  font-family: 'Great Vibes', cursive;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    box-sizing: border-box;
+    outline: none;
+    overflow: hidden;
+    background-image: linear-gradient(45deg, rgba(255, 0, 0, .3), rgba(255, 0, 0, .5)), url('../src/assets/background.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding-bottom: 2em;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
